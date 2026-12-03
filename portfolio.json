@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-03T13:16:41.679Z",
+  "updated": "2026-12-03T13:16:44.541Z",
   "positions": [
     {
       "sym": "BTC",
@@ -9,14 +9,6 @@
       "qty": 0.475,
       "binance": "BTCUSDT",
       "cg": "bitcoin"
-    },
-    {
-      "sym": "XRP",
-      "name": "XRP",
-      "group": "alt",
-      "qty": 1550,
-      "binance": "XRPUSDT",
-      "cg": "ripple"
     },
     {
       "sym": "BNB",
