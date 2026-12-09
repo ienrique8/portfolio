@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-09T18:45:26.872Z",
+  "updated": "2026-12-09T18:45:44.550Z",
   "positions": [
     {
       "sym": "BTC",
@@ -24,6 +24,14 @@
       "group": "usd",
       "qty": 10,
       "fixed": true
+    },
+    {
+      "sym": "MSTR",
+      "name": "MSTR",
+      "group": "stock",
+      "qty": 10,
+      "fut": "MSTRUSDT",
+      "spot": "MSTRBUSDT"
     }
   ]
 }
