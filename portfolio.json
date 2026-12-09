@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updated": "2026-12-03T13:16:48.833Z",
+  "updated": "2026-12-09T18:45:26.872Z",
   "positions": [
     {
       "sym": "BTC",
       "name": "Bitcoin",
       "group": "btc",
-      "qty": 0.475,
+      "qty": 0.5144,
       "binance": "BTCUSDT",
       "cg": "bitcoin"
     },
