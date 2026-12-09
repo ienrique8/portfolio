@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-09T18:45:44.550Z",
+  "updated": "2026-12-09T18:46:26.433Z",
   "positions": [
     {
       "sym": "BTC",
@@ -14,7 +14,7 @@
       "sym": "BNB",
       "name": "BNB",
       "group": "alt",
-      "qty": 2,
+      "qty": 2.5,
       "binance": "BNBUSDT",
       "cg": "binancecoin"
     },
