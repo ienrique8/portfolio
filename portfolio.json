@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-09T18:47:42.309Z",
+  "updated": "2026-12-15T14:59:15.968Z",
   "positions": [
     {
       "sym": "BTC",
@@ -32,6 +32,14 @@
       "qty": 10,
       "fut": "MSTRUSDT",
       "spot": "MSTRBUSDT"
+    },
+    {
+      "sym": "SOL",
+      "name": "SOL",
+      "group": "alt",
+      "qty": 2,
+      "binance": "SOLUSDT",
+      "fut": "SOLUSDT"
     }
   ]
 }
