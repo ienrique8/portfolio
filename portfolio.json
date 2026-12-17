@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-15T14:59:15.968Z",
+  "updated": "2026-12-17T12:58:48.076Z",
   "positions": [
     {
       "sym": "BTC",
@@ -40,6 +40,14 @@
       "qty": 2,
       "binance": "SOLUSDT",
       "fut": "SOLUSDT"
+    },
+    {
+      "sym": "XRP",
+      "name": "XRP",
+      "group": "alt",
+      "qty": 137,
+      "binance": "XRPUSDT",
+      "fut": "XRPUSDT"
     }
   ]
 }
